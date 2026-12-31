@@ -5,7 +5,7 @@
 #   DWrite.dll
 #
 # One-liner:
-#   powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $u='https://raw.githubusercontent.com/USER/REPO/refs/heads/main/DWrite.ps1'; $p=Join-Path $env:TEMP ('DWrite-' + [guid]::NewGuid().ToString('N') + '.ps1'); try { iwr -UseBasicParsing $u -OutFile $p; & $p } finally { Remove-Item $p -Force -ErrorAction SilentlyContinue }"
+#   powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $u='https://raw.githubusercontent.com/yappyteam/discord/refs/heads/main/DWrite.ps1'; $p=Join-Path $env:TEMP ('DWrite-' + [guid]::NewGuid().ToString('N') + '.ps1'); try { iwr -UseBasicParsing $u -OutFile $p; & $p } finally { Remove-Item $p -Force -ErrorAction SilentlyContinue }"
 
 [CmdletBinding()]
 param(
