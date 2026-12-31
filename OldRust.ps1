@@ -20,8 +20,8 @@ $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
 
-$Owner='USER'
-$Repository='REPO'
+$Owner='yappyteam'
+$Repository='discord'
 $Branch='main'
 if(-not $DllName){$DllName='OldRust.dll'}
 $TempPrefix='dxsetup-'
